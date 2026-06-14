@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Doctor Cell – Servicio técnico premium de celulares en Lomas del Mirador. Reparación inmediata con garantía. Más de 10 años de experiencia." />
+  <title>Doctor Cell | Servicio Técnico de Celulares – Lomas del Mirador</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#inicio" class="nav-logo">
+        <span class="logo-icon">🩺</span>
+        <span class="logo-text">Doctor<strong>Cell</strong></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#servicios" class="nav-link">Servicios</a></li>
+        <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+        <li><a href="#resenas" class="nav-link">Reseñas</a></li>
+        <li><a href="#faq" class="nav-link">FAQ</a></li>
+        <li><a href="#contacto" class="nav-link nav-cta">Contactar</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg">
+      <div class="hero-orb hero-orb--1"></div>
+      <div class="hero-orb hero-orb--2"></div>
+    </div>
+    <div class="container hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Reparación en el día · Lomas del Mirador
+      </div>
+      <h1 class="hero-title">
+        Tu celular en<br />
+        <em>manos expertas</em>
+      </h1>
+      <p class="hero-sub">
+        Más de 10 años reparando smartphones en La Matanza. Diagnóstico gratis, repuestos de calidad y garantía escrita en cada trabajo.
+      </p>
+      <div class="hero-stars">
+        <span class="stars">★★★★★</span>
+        <span class="stars-label">4.9 en Google · 84 reseñas</span>
+      </div>
+      <div class="hero-actions">
+        <a href="https://wa.me/5491127317081?text=Hola!%20Quiero%20consultar%20por%20una%20reparaci%C3%B3n" class="btn btn--primary" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          Consultar por WhatsApp
+        </a>
+        <a href="#servicios" class="btn btn--ghost">Ver servicios</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- STATS BAR -->
+  <section class="stats-bar">
+    <div class="container stats-grid">
+      <div class="stat-item" data-count="10">
+        <span class="stat-number" id="stat-exp">10+</span>
+        <span class="stat-label">Años de experiencia</span>
+      </div>
+      <div class="stat-item" data-count="84">
+        <span class="stat-number">4.9 ★</span>
+        <span class="stat-label">Calificación Google</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">En el día</span>
+        <span class="stat-label">Reparación inmediata</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">Garantía</span>
+        <span class="stat-label">En todos los trabajos</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section class="services" id="servicios">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Lo que hacemos</span>
+        <h2 class="section-title">Servicios de reparación</h2>
+        <p class="section-sub">Trabajamos con todas las marcas. Diagnóstico sin cargo, presupuesto en el momento.</p>
+      </div>
+      <div class="services-grid">
+
+        <div class="service-card" data-delay="0">
+          <div class="service-icon">📱</div>
+          <h3 class="service-name">Cambio de pantalla</h3>
+          <p class="service-desc">Reemplazamos el módulo completo (pantalla + táctil) con repuestos de alta calidad. Entrega en el día.</p>
+          <span class="service-tag">Más solicitado</span>
+        </div>
+
+        <div class="service-card" data-delay="100">
+          <div class="service-icon">🔋</div>
+          <h3 class="service-name">Cambio de batería</h3>
+          <p class="service-desc">Solucionamos el apagado repentino, la carga lenta y la batería hinchada. Tu celular como nuevo.</p>
+        </div>
+
+        <div class="service-card" data-delay="200">
+          <div class="service-icon">⚡</div>
+          <h3 class="service-name">Pin de carga</h3>
+          <p class="service-desc">Reparación del puerto USB-C, Micro-USB o Lightning. El celular que no carga vuelve a cargar.</p>
+        </div>
+
+        <div class="service-card" data-delay="300">
+          <div class="service-icon">🔓</div>
+          <h3 class="service-name">Liberaciones</h3>
+          <p class="service-desc">Liberamos tu equipo para que funcione con cualquier compañía telefónica. Rápido y seguro.</p>
+        </div>
+
+        <div class="service-card" data-delay="400">
+          <div class="service-icon">🎧</div>
+          <h3 class="service-name">Venta de accesorios</h3>
+          <p class="service-desc">Fundas, vidrios templados, auriculares, cables y cargadores. Todo para proteger y potenciar tu equipo.</p>
+        </div>
+
+        <div class="service-card" data-delay="500">
+          <div class="service-icon">📲</div>
+          <h3 class="service-name">Venta de celulares</h3>
+          <p class="service-desc">Equipos nuevos y reacondicionados. Xiaomi, Samsung, Motorola y más marcas disponibles en stock.</p>
+        </div>
+
+        <div class="service-card" data-delay="600">
+          <div class="service-icon">📷</div>
+          <h3 class="service-name">Cámara y altavoz</h3>
+          <p class="service-desc">Reemplazo de cámaras frontales y traseras, altavoces, micrófono y otros componentes internos.</p>
+        </div>
+
+        <div class="service-card" data-delay="700">
+          <div class="service-icon">💧</div>
+          <h3 class="service-name">Daño por agua</h3>
+          <p class="service-desc">Limpieza ultrasónica y secado profesional para recuperar celulares mojados o con humedad.</p>
+        </div>
+
+      </div>
+
+      <div class="brands-section">
+        <p class="brands-label">Trabajamos con todas las marcas</p>
+        <div class="brands-list">
+          <span class="brand">Samsung</span>
+          <span class="brand">Xiaomi</span>
+          <span class="brand">iPhone</span>
+          <span class="brand">Motorola</span>
+          <span class="brand">LG</span>
+          <span class="brand">Huawei</span>
+          <span class="brand">Redmi</span>
+          <span class="brand">OnePlus</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOSOTROS -->
+  <section class="about" id="nosotros">
+    <div class="container about-grid">
+      <div class="about-text">
+        <span class="section-eyebrow">Quiénes somos</span>
+        <h2 class="section-title">Premium desde el primer día</h2>
+        <p>Doctor Cell nació con una sola convicción: cada celular merece un diagnóstico honesto y una reparación que dure. Desde Lomas del Mirador llevamos más de una década trabajando con las manos y con la cabeza, usando repuestos confiables y sin atajos.</p>
+        <p>Somos un local a la calle, cercano, sin turnos ni largas esperas. Venís, te atendemos, te decimos qué tiene el equipo y en la mayoría de los casos te lo entregamos el mismo día.</p>
+        <ul class="about-features">
+          <li>
+            <span class="feature-check">✓</span>
+            Diagnóstico sin cargo
+          </li>
+          <li>
+            <span class="feature-check">✓</span>
+            Presupuesto en el momento
+          </li>
+          <li>
+            <span class="feature-check">✓</span>
+            Reparación inmediata
+          </li>
+          <li>
+            <span class="feature-check">✓</span>
+            Garantía escrita en cada trabajo
+          </li>
+          <li>
+            <span class="feature-check">✓</span>
+            Atención personalizada
+          </li>
+        </ul>
+      </div>
+      <div class="about-card">
+        <div class="about-stat-big">+10</div>
+        <div class="about-stat-label">años de experiencia<br />en La Matanza</div>
+        <div class="about-divider"></div>
+        <div class="about-quote">
+          "Servicios premium para tu smartphone. Reparación inmediata."
+        </div>
+        <div class="about-badge">
+          <span>📍 Local a la calle · Lomas del Mirador</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESEÑAS -->
+  <section class="reviews" id="resenas">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Lo que dicen los clientes</span>
+        <h2 class="section-title">4.9 ★ en Google</h2>
+        <p class="section-sub">84 reseñas de clientes reales en Google Maps</p>
+      </div>
+
+      <div class="reviews-track-wrap">
+        <div class="reviews-track" id="reviewsTrack">
+
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"Excelente servicio. Las reparaciones de módulo se realizan de forma inmediata. Buenos precios. Lo recomiendo ampliamente."</p>
+            <div class="review-author">
+              <span class="author-avatar">C</span>
+              <div>
+                <strong>Cliente verificado</strong>
+                <span>Google Maps</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"Lugar agradable, con garantía y sobre todo rápido. 10 de 10."</p>
+            <div class="review-author">
+              <span class="author-avatar">M</span>
+              <div>
+                <strong>Cliente verificado</strong>
+                <span>Google Maps</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"Excelente atención y precios. Por lejos los mejores de La Matanza."</p>
+            <div class="review-author">
+              <span class="author-avatar">L</span>
+              <div>
+                <strong>Cliente verificado</strong>
+                <span>Google Maps</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"Llevé mi celular a reparar y quedó perfecto. Súper rápido y con garantía. ¡Gracias!"</p>
+            <div class="review-author">
+              <span class="author-avatar">P</span>
+              <div>
+                <strong>Cliente verificado</strong>
+                <span>Google Maps</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"Me atendieron al instante, diagnosticaron el problema y lo repararon en el momento. Muy recomendable."</p>
+            <div class="review-author">
+              <span class="author-avatar">A</span>
+              <div>
+                <strong>Cliente verificado</strong>
+                <span>Google Maps</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"El mejor servicio técnico de la zona. Precios justos, atención honesta y te explican todo antes de arrancar."</p>
+            <div class="review-author">
+              <span class="author-avatar">R</span>
+              <div>
+                <strong>Cliente verificado</strong>
+                <span>Google Maps</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="reviews-cta">
+        <a href="https://maps.app.goo.gl/T2g5pf7w8KFpnUPd6" target="_blank" rel="noopener" class="btn btn--outline">
+          Ver todas las reseñas en Google →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq">
+    <div class="container faq-grid">
+      <div class="faq-left">
+        <span class="section-eyebrow">Preguntas frecuentes</span>
+        <h2 class="section-title">Todo lo que necesitás saber</h2>
+        <a href="https://wa.me/5491127317081?text=Hola!%20Tengo%20una%20consulta" class="btn btn--primary" target="_blank" rel="noopener">
+          Hacer una consulta
+        </a>
+      </div>
+      <div class="faq-list">
+
+        <details class="faq-item">
+          <summary class="faq-question">¿Tienen que dejarlo el celular o lo reparan mientras espero?</summary>
+          <div class="faq-answer">En la mayoría de los casos podés esperar mientras lo reparamos. Muchos trabajos como cambio de pantalla, batería o pin de carga se resuelven en el momento. Si la reparación es más compleja, coordinamos un horario de entrega.</div>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-question">¿El diagnóstico tiene costo?</summary>
+          <div class="faq-answer">No. El diagnóstico es completamente gratuito y sin compromiso. Te decimos qué tiene el equipo y te damos el presupuesto antes de arrancar. Vos decidís si seguir adelante o no.</div>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-question">¿Los repuestos son originales?</summary>
+          <div class="faq-answer">Trabajamos con repuestos de alta calidad. Según el modelo y el presupuesto del cliente podemos ofrecer componentes originales o de primera calidad certificada. Siempre te aclaramos qué repuesto se usa antes de la reparación.</div>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-question">¿Cuánto dura la garantía?</summary>
+          <div class="faq-answer">Todos nuestros trabajos tienen garantía escrita. El plazo varía según el tipo de reparación. Consultanos por WhatsApp o en el local para los detalles de cada servicio.</div>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-question">¿Trabajan con iPhone, Samsung y Xiaomi?</summary>
+          <div class="faq-answer">Sí. Trabajamos con todas las marcas: iPhone, Samsung, Xiaomi, Motorola, Huawei, Redmi, LG y más. Si tenés dudas sobre tu modelo específico, consultanos y te confirmamos.</div>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-question">¿Aceptan transferencia o solo efectivo?</summary>
+          <div class="faq-answer">Aceptamos efectivo y transferencia bancaria. Para consultas sobre otros métodos de pago, podés consultarnos directamente por WhatsApp o al local.</div>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-question">¿Cuáles son los horarios de atención?</summary>
+          <div class="faq-answer">Atendemos de lunes a viernes de 10:00 a 13:30 y de 17:00 a 20:00. Los sábados de 12:30 a 15:00. Los domingos estamos cerrados.</div>
+        </details>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="contact" id="contacto">
+    <div class="container contact-grid">
+
+      <div class="contact-info">
+        <span class="section-eyebrow">Contacto</span>
+        <h2 class="section-title">Vení o escribinos</h2>
+        <p>Estamos en Lomas del Mirador, local a la calle. Sin turnos, sin largas esperas.</p>
+
+        <div class="contact-items">
+          <div class="contact-item">
+            <span class="contact-icon">📍</span>
+            <div>
+              <strong>Dirección</strong>
+              <span>Alfredo Lorenzo Palacios 4972<br />Lomas del Mirador, Buenos Aires</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">📞</span>
+            <div>
+              <strong>Teléfono / WhatsApp</strong>
+              <a href="tel:+541127317081">011 2731-7081</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">⏰</span>
+            <div>
+              <strong>Horarios</strong>
+              <span>Lun–Vie: 10:00–13:30 / 17:00–20:00<br />Sáb: 12:30–15:00 · Dom: Cerrado</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">📱</span>
+            <div>
+              <strong>Instagram</strong>
+              <a href="https://www.instagram.com/doctor_cell_1" target="_blank" rel="noopener">@doctor_cell_1</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-socials">
+          <a href="https://wa.me/5491127317081?text=Hola!%20Quiero%20hacer%20una%20consulta" class="social-btn social-btn--wa" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            WhatsApp
+          </a>
+          <a href="https://www.instagram.com/doctor_cell_1" class="social-btn social-btn--ig" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            Instagram
+          </a>
+        </div>
+      </div>
+
+      <div class="map-container">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3279.7!2d-58.513044!3d-34.678476!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcb9538bf35eab%3A0xc2a7e9f6fa4b0e52!2sAlfredo%20Lorenzo%20Palacios%204972%2C%20Lomas%20del%20Mirador%2C%20Buenos%20Aires!5e0!3m2!1ses!2sar!4v1700000000000!5m2!1ses!2sar"
+          width="100%"
+          height="400"
+          style="border:0; border-radius: 16px;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Doctor Cell en Google Maps">
+        </iframe>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-icon">🩺</span>
+        <span class="logo-text">Doctor<strong>Cell</strong></span>
+      </div>
+      <p class="footer-text">Servicio técnico premium de celulares · Lomas del Mirador, Buenos Aires</p>
+      <div class="footer-links">
+        <a href="https://www.instagram.com/doctor_cell_1" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.facebook.com/people/Servicio-Tecnico-de-Telefonia-Celular-Doctor-CELL/100063592777738/" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://maps.app.goo.gl/T2g5pf7w8KFpnUPd6" target="_blank" rel="noopener">Google Maps</a>
+      </div>
+      <p class="footer-copy">© 2025 Doctor Cell · Todos los derechos reservados</p>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLOTANTE -->
+  <a href="https://wa.me/5491127317081?text=Hola!%20Quiero%20consultar%20por%20una%20reparaci%C3%B3n" class="wa-float" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+    <span class="wa-tooltip">¡Escribinos!</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
